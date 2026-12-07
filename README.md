@@ -4,7 +4,7 @@ Ejercicio de programación del curso Taller de Programación: R de la de la Univ
 
 En este repositorio aparece:
 
--    El archivo .ipynb (Taller2.R) con todo el código realizado para los cálculos y las visualizaciones.
+-    El archivo .R (Taller2.R) con todo el código realizado para los cálculos y las visualizaciones.
 
 -    El texto con el reporte final presentado (Taller2.pdf).
 
